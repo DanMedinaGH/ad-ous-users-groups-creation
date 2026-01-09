@@ -2,6 +2,8 @@
 ![Active Directory Banner](./assets/images/active_directory_banner.png)
 In this project we will create **organizational units (OUs)** for our domain. We will also create users and groups for our OUs.
 
+## Acknowledgments
+This lab was created using [East Charmer's Windows Server Lab series](https://www.youtube.com/playlist?list=PLAdEnQWAAbfXMY2D4HVZOe-ChfTKmaJfQ).
 
 ## Operating Systems
 - Windows 11 (x86-64)
